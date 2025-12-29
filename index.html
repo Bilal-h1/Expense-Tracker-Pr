@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Expense Tracker</h2>
+    <div class="controls">
+        <select id="currency">
+            <option value="₹">INR</option>
+            <option value="$">USD</option>
+            <option value="€">EUR</option>
+        </select>
+        <button id="themeToggle">Dark Mode</button>
+    </div>
+    <div class="balance">
+        <h4>Balance</h4>
+        <h1 id="balance">₹0</h1>
+    </div>
+    <div class="summary">
+        <div>
+            <h4>Income</h4>
+            <p id="income" class="money plus">₹0</p>
+        </div>
+        <div>
+            <h4>Expense</h4>
+            <p id="expense" class="money minus">₹0</p>
+        </div>
+    </div>
+    <input type="month" id="monthFilter">
+    <h3>Add Transaction</h3>
+    <form id="form">
+        <input type="text" id="text" placeholder="Description" required>
+        <select id="category">
+            <option value="Food">Food</option>
+            <option value="Transport">Transport</option>
+            <option value="Bills">Bills</option>
+            <option value="Shopping">Shopping</option>
+        </select>
+        <input type="number" id="amount" placeholder="Amount (+ / -)" required>
+        <button>Add</button>
+    </form>
+    <ul id="list"></ul>
+    <canvas id="expenseChart"></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

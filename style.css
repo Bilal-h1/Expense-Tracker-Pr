@@ -1,0 +1,61 @@
+:root {
+    --bg: #ffffff;
+    --text: #000;
+    --card: #f4f4f4;
+}
+
+.dark {
+    --bg: #121212;
+    --text: #ffffff;
+    --card: #1e1e1e;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.container {
+    max-width: 400px;
+    margin: 20px auto;
+    background: var(--card);
+    padding: 20px;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+}
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.money.plus { color: green; }
+.money.minus { color: red; }
+
+input, select, button {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #ddd;
+    padding: 10px;
+    margin: 8px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    cursor: pointer;
+}
